@@ -1,0 +1,62 @@
+# Dependencies
+node_modules/
+**/node_modules/
+vendor/
+**/vendor/
+
+# Environment files
+.env
+.env.*
+!.env.example
+!.env.*.example
+**/.env
+**/.env.*
+!**/.env.example
+!**/.env.*.example
+
+# Logs
+logs/
+**/logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# OS Files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# IDE & Editors
+.idea/
+**/.idea/
+.vscode/*
+!.vscode/extensions.json
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Build outputs & caches
+dist/
+**/dist/
+dist-ssr/
+.phpunit.cache/
+.phpunit.result.cache
+storage/*.key
+storage/pail/
+PROJETO/code/api/storage/framework/cache/*
+PROJETO/code/api/storage/framework/sessions/*
+PROJETO/code/api/storage/framework/views/*
+PROJETO/code/api/bootstrap/cache/*
+!PROJETO/code/api/bootstrap/cache/.gitignore
+!PROJETO/code/api/storage/framework/cache/.gitignore
+!PROJETO/code/api/storage/framework/sessions/.gitignore
+!PROJETO/code/api/storage/framework/views/.gitignore
+
+# Archive & temporary files
+*.zip
+*.tar.gz
+bun.lockb
